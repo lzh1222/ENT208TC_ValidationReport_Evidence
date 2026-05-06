@@ -1,0 +1,29 @@
+Interview Transcript P1
+Background: Second-year student, non-music major, mobile device testing
+Session format: In-person
+Session length: Approximately 18 minutes
+Test focus: Four-layer interaction understanding, audio feedback perception, result page accuracy
+
+Moderator: Thank you for joining this testing session. We are testing the website, not you. Please think aloud while using it. First, please open the homepage and tell us what you notice.
+P1: The interface looks cool. The dark theme feels quite futuristic. There is a big dot in the middle, and below it there are four step progress bars. But at first, I did not know whether to click the dot first or look somewhere else. There is no obvious "start" instruction on the homepage.
+Moderator: Please complete the first layer test, the Rhythm layer. Click the pulsing dot in the center of the screen.
+P1: I clicked, and there is a drum sound! The faster I click, the denser the sound. This is quite fun. It feels like playing a game. But 20 seconds is a bit short — I was still playing when it ended.
+Observation: P1 clicked approximately 15 times, with rhythm accelerating from slow to fast. She clearly perceived the drum density change and showed an excited facial expression.
+Moderator: Now enter the second layer, the Harmony layer. Please drag the glowing orb in the center of the screen.
+P1: This orb can be dragged. When I slide left and right, the sound changes. Moving left seems darker, right seems brighter? But I am not sure if that is just my imagination. The progress bar is counting down, and I feel a bit nervous — worried that I am not dragging enough.
+Observation: P1 dragged the orb three times, trying both directions. However, she expressed uncertainty about whether the change was obvious, suggesting that clearer visual feedback might help.
+Moderator: Third layer, the Melody layer. Please draw a line freely on the canvas, then release your finger.
+P1: This is interesting! I drew a line from bottom to top. After releasing, a melody played that went upward in pitch. Then I drew a flat line, and the sound did not change much. But I think if the line thickness or color could change, it would be more fun.
+Observation: P1 drew two lines (an ascending line and a flat line). She was able to perceive the pitch change, which worked better than the previous layers. However, she asked what would happen if she drew a wavy line, suggesting a desire for more exploratory features.
+Moderator: Final layer, the Space layer. Please drag the listening point to different positions on the canvas.
+P1: When I drag it to the corner, the sound seems more "empty" — like more echo was added. The center is drier. I can hear the difference, but it is not very strong. Probably it would be more noticeable with headphones.
+Moderator: Please listen to the automatically generated 40-second mix, then look at the results page.
+P1: (After listening) The music is quite nice, very relaxing. The results page told me I am a "Gentle Healer," and I think that is quite accurate, because I was feeling relaxed today. But the results page only shows one label. I am curious how it was calculated. The "Daily Fortune" is quite cute — it says "good to listen to music, avoid staying up late."
+Moderator: Would you share this result with friends?
+P1: Maybe I would take a screenshot and post it to my social feed. It feels quite novel. But it would be more convenient if there was a direct share button.
+Key Observations:
+P1 liked the overall concept and found it more interesting than typical psychological tests
+Rhythm and Melody layers had clear perception; Harmony and Space layers need stronger audio/visual feedback
+Homepage lacks a clear "start" indicator
+Results page needs more dimensional explanation beyond a single label
+A share button feature would be beneficial
